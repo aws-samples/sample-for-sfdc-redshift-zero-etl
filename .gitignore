@@ -1,0 +1,15 @@
+*.swp
+package-lock.json
+*__pycache__/*
+salesforce_zero_etl/__pycache__/
+.pytest_cache
+.venv
+*.egg-info
+.idea/*
+
+# CDK asset staging directory
+.cdk.staging
+# Generated CDK output, rebuilt during synthesis
+cdk.out
+# Cache file, regenerated based on environment
+cdk.context.json

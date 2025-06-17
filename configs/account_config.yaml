@@ -1,0 +1,7 @@
+accounts:
+  beta:
+    account: "<account-id>"
+    salesforce_instance_name: "<salesforce-instance-name>"
+    
+common:
+  region: "us-east-1"
